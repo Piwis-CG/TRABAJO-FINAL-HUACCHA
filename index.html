@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Turismo en San Martín - Perú</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Turismo en San Martín</h1>
+    <p>Región amazónica llena de naturaleza, cultura y aventura</p>
+</header>
+
+<nav>
+    <button onclick="mostrarSeccion('info')">Información</button>
+    <button onclick="mostrarSeccion('lugares')">Lugares Turísticos</button>
+    <button onclick="mostrarSeccion('hospedajes')">Hospedajes</button>
+    <button onclick="mostrarSeccion('parques')">Parques y Reservas</button>
+</nav>
+
+<!-- Información General -->
+<section id="info" class="active">
+    <h2>📌 Información General</h2>
+    <div class="card">
+        <p><center>
+            San Martín es un departamento del Perú situado en la parte norte del país, con capital en la ciudad de Moyobamba. Su ciudad más poblada es Tarapoto.
+
+            Limita por el norte con el departamento de Amazonas, por el noreste con el departamento de Loreto, por el sur con el departamento de Huánuco y por el oeste con el departamento de La Libertad. Con 51 253 km² es el séptimo departamento más extenso —por detrás de Loreto, Ucayali, Madre de Dios, Cuzco, Puno y Arequipa— y, con 14,2 habs./km², el octavo menos densamente poblado, por delante de Ayacucho, Pasco, Moquegua, Amazonas, Ucayali, Loreto y Madre de Dios. Fue creado mediante Ley 201, del 4 de septiembre de 1906.
+
+            Fue parte de la Intendencia de Trujillo, que llegó a tener nueve partidos que fueron Trujillo, Lambayeque, Piura, Cajamarca, Huamachuco, Chota, Moyobamba, Chachapoyas, Jaén y Maynas. Este último partido, anteriormente, conformaba los departamentos de lo que hoy se conoce como San Martín, Ucayali y Loreto, siendo la Intendencia de Trujillo la más grande del virreinato del Perú, es decir, casi todo el norte del Perú actual. Su primer intendente fue Fernando Saavedra, de 1784 a 1791. Después de este, le seguirían Vicente Gil de Taboada (1791-1805 y 1810-1820). Mediante una real cédula del 15 de julio de 1802, pasó a formar parte de la entonces flamante de la Comandancia General de Maynas, que abarcaba de iure las actuales regiones peruanas de Amazonas, Cajamarca, Ucayali y Loreto, además de San Martín.
+
+            En 1822 el Gobierno de Colombia envió al Perú a Joaquín Mosquera a solicitar la restitución de Maynas. El 25 de julio de 1824, el Congreso de la Gran Colombia dictó una ley de división territorial pretendiendo incluir en la provincia de Pichincha del región de Quito al cantón de Quijos, según los límites que tenía al tiempo de creación del virreinato de Nueva Granada. Pretendía incorporar también al región de Azuay la provincia de Jaén de Bracamoros y Maynas. La negativa peruana a ceder los territorios desencadenó una guerra entre ambos países: la guerra grancolombo-peruana.
+
+            A partir de la ley del 21 de noviembre de 1832, Maynas fue integrada al territorio del nuevo departamento peruano de Amazonas, del cual se separó en 1853, cuando se crea un Gobierno político en Loreto.
+
+            En la actualidad, tiene muy buenas relaciones con los departamentos de Huánuco, Áncash y departamentos que fueron parte de la Intendencia de Trujillo como Ucayali, Loreto y La Libertad.
+        </center></p>
+    </div>
+</section>
+
+<section id="lugares">
+    <h2>🌄 Lugares Turísticos</h2>
+    <input type="text" id="buscador" placeholder="Buscar lugar turístico..." onkeyup="filtrarLugares()">
+
+    <div class="contenedor-lugares">
+        <!-- Catarata de Ahuashiyacu -->
+        <div class="card lugar">
+            <h3>Catarata de Ahuashiyacu</h3>
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/14/5d/7b/caption.jpg?w=1200&h=-1&s=1">
+            <p>Una cascada de aproximadamente 40 metros rodeada de vegetación amazónica. Es un lugar ideal para caminatas, fotografía y disfrutar de la naturaleza.</p>
+            <ul>
+                <li>Ubicación: Cerca de Tarapoto</li>
+                <li>Acceso: Caminata corta desde la carretera</li>
+                <li>Consejo: Llevar zapatos cómodos y traje de baño</li>
+            </ul>
+        </div>
+
+        <!-- Laguna Azul -->
+        <div class="card lugar">
+            <h3>Laguna Azul (Sauce)</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD1-BmRwnwRJP97cUfezTQIX1H46coUKqB8Q&s" alt="Laguna Azul">
+            <p>La Laguna Azul es conocida por sus aguas cristalinas y color turquesa. Perfecta para paseos en bote, pesca deportiva y picnic en familia.</p>
+            <ul>
+                <li>Ubicación: Distrito de Sauce</li>
+                <li>Actividades: Kayak, pesca y observación de aves</li>
+                <li>Entrada: Gratuita</li>
+            </ul>
+        </div>
+
+        <!-- Lamas -->
+        <div class="card lugar">
+            <h3>Lamas</h3>
+            <img src="https://portal.andina.pe/EDPfotografia3/Thumbnail/2023/08/05/000982607W.webp" alt="Ciudad de Lamas">
+            <p>Lamas es conocida como la “Ciudad de los Tres Pisos”. Conserva tradiciones indígenas y es famosa por su gastronomía, festivales y artesanía.</p>
+            <ul>
+                <li>Ubicación: Región San Martín</li>
+                <li>Actividades: Turismo cultural, compra de artesanías</li>
+                <li>Lugares cercanos: Castillo de Lamas y miradores panorámicos</li>
+            </ul>
+        </div>
+
+        <!-- Tarapoto -->
+        <div class="card lugar">
+            <h3>Tarapoto</h3>
+            <img src="https://portal.andina.pe/EDPfotografia3/Thumbnail/2023/02/21/000935179W.webp" alt="Plaza de Tarapoto">
+            <p>Capital turística de San Martín. Conocida por su clima cálido, mercados de artesanía y punto de partida hacia cascadas y lagunas cercanas.</p>
+            <ul>
+                <li>Clima: Cálido y húmedo</li>
+                <li>Actividades: Compras, gastronomía, tours ecológicos</li>
+                <li>Cómo llegar: Por avión o carretera</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Hospedajes -->
+<section id="hospedajes">
+    <h2>🛏️ Hospedajes</h2>
+    
+    <!-- Hoteles -->
+    <h3>Hoteles en Tarapoto</h3>
+    <div class="cards-container">
+        <div class="card" onclick="mostrarInfo('hotel1')">
+            <h4>Hotel Sol de Oro</h4>
+            <img src="https://soldeoro.com.pe/wp-content/uploads/2025/10/2_2_11zon.jpg" alt="hotel sol">
+        </div>
+        <div class="card" onclick="mostrarInfo('hotel2')">
+            <h4>Hotel Amazonas</h4>
+            <img src="https://delamazonas.com/wp-content/uploads/2023/06/Hotel-Pumarinri-tarapoto-peru.jpg">
+        </div>
+        <div class="card" onclick="mostrarInfo('hotel3')">
+            <h4>Hotel Amaelva</h4>
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/532445426.jpg?k=6d130f1e084235ee469818a9e7b9ab605bb6efddf0a1e6a2e655e5e334bc87d0&o=">
+        </div>
+    </div>
+
+    <!-- Popup -->
+    <div id="info" class="info-popup" style="display:none;">
+        <span class="close" onclick="cerrarInfo()">&times;</span>
+        <h3 id="info-title"></h3>
+        <img id="info-img" src="" alt="" />
+        <p id="info-text"></p>
+    </div>
+</section>
+
+<!-- Parques y Reservas -->
+<section id="parques">
+    <h2>🌳 Parques y Reservas Naturales</h2>
+    <div class="grid-container">
+        <div class="card">
+            <h3>Parque Nacional Río Abiseo</h3>
+            <img src="https://peru.info/archivos/publicacion/83-imagen-163242332020.jpg" alt="Parque Nacional Río Abiseo">
+        </div>
+        <div class="card">
+            <h3>Parque Nacional Cordillera Azul</h3>
+            <img src="https://imgs.mongabay.com/wp-content/uploads/sites/25/2025/07/09172809/Montanas_Mananshahuemana_Rio_Pisqui-fotos-Alvaro-Del-Campo-2-768x512.jpg" alt="Parque Nacional Cordillera Azul">
+        </div>
+        <div class="card">
+            <h3>Área de Conservación Regional Tingana</h3>
+            <img src="https://tarapoto.com/wp-content/uploads/2020/06/tingana-fb.jpg" alt="Área de Conservación Regional Tingana">
+        </div>
+        <!-- Si quieres agregar más parques, se añadirán automáticamente a la cuadrícula -->
+    </div>
+</section>
+
+<style>
+#parques h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+}
+</style>
+
+<footer>
+    <p>© 2025 Turismo San Martín - Perú</p>
+</footer>
+
+<script src="dinamic.js">
+
+</script>
+
+</body>
+</html>

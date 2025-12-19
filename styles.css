@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Moyobamba%2C_Peru%2C_2018.jpg/3000px-Mapcarta.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+section {
+    display: none;
+    padding: 30px;
+    flex: 1;
+}
+.contenedor-lugares {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
+    gap: 20px;
+}
+
+/* Responsive: en pantallas pequeñas, 1 columna */
+@media (max-width: 768px) {
+    .contenedor-lugares {
+        grid-template-columns: 1fr;
+    }
+}
+.card.lugar img {
+    width: 100%;   /* Que ocupe el ancho de la tarjeta */
+    height: 600;  /* Altura automática para mantener proporción */
+    border-radius: 8px;
+    object-fit: cover;
+}
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    flex: 1 1 200px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background-color: #e0e0ff;
+}
+
+.info-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border: 2px solid #444;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 400px;
+    z-index: 1000;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+.info-popup img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+header {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #1b5e20;
+    padding: 10px;
+    text-align: center;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    margin: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    text-decoration: underline;
+}
+
+section {
+    display: none;
+    padding: 30px;
+}
+
+section.active {
+    display: block;
+}
+
+h2 {
+    color: #2e7d32;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input {
+    padding: 8px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
